@@ -1,0 +1,65 @@
+---
+permalink: /
+title: "Junteng Liu"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+Junteng Liu is a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), and a member of the HKUST NLP Group under the supervision of Professor Junxian He. Junteng's research focuses on natural language processing and machine learning, with research interests in LLM reasoning and reinforcement learning, hallucination in vision-language models (VLM), and LLM truthfulness and interpretability.
+
+## Education
+
+- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present)
+  - Member of the HKUST NLP Group; advisor: Professor Junxian He.
+- **B.Eng.**, Shanghai Jiao Tong University (2020–2024)
+  - Graduated in June 2024.
+  - Received the Zhiyuan Honor Scholarship.
+
+## Research Experience
+
+- **Research Intern**, MINIMAX (February 2025 – Present)
+- **Research Intern**, Tencent WXG (June 2024 – September 2024)
+  - Advisor: Zifei Shan.
+- **Research Intern**, Shanghai AI Lab (June 2023 – December 2023)
+  - Advisor: Prof. Yu Cheng.
+
+## Research Interests
+
+- LLM Reasoning and Reinforcement Learning
+- Hallucination in Vision-Language Models (VLM)
+- LLM Truthfulness and Interpretability
+
+## Publications
+
+- **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ site.baseurl }}/publication/synlogic/)**  
+  Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.  
+  arXiv, 2025. *(First author)*. GitHub code repository available.
+
+- **[On the Perception Bottleneck of VLMs for Chart Understanding]({{ site.baseurl }}/publication/perception-bottleneck/)**  
+  Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.  
+  arXiv, 2025. *(First author)*. Code repository: Vision4Chart.
+
+- **[On the Universal Truthfulness Hyperplane Inside LLMs]({{ site.baseurl }}/publication/universal-truthfulness-hyperplane/)**  
+  Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He.  
+  EMNLP, 2024. *(First author)*. Code repository: Universal_Truthfulness_Hyperplane.
+
+- **[In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ site.baseurl }}/publication/in-context-sharpness/)**  
+  Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.  
+  ICML, 2024.
+
+- **[C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models]({{ site.baseurl }}/publication/ceval/)**  
+  Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.  
+  NeurIPS, 2023.
+
+- **[Composing Parameter-Efficient Modules with Arithmetic Operations]({{ site.baseurl }}/publication/composing-pe-modules/)**  
+  Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.  
+  NeurIPS, 2023.
+
+## Contact
+
+- Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
+- GitHub: [Vicent0205](https://github.com/Vicent0205)
+- Google Scholar: [profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+- X (Twitter): [@junteng88716710](https://twitter.com/junteng88716710)
