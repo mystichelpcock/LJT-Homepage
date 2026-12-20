@@ -30,7 +30,7 @@ I am a first-year PhD candidate at HKUST NLP Group, advised by Professor Junxian
 
 ## Publications
 
-See also the [Publications](/publications/) page.
+See also the [Publications]({{ '/publications/' | relative_url }}) page.
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025)  
    Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.  
