@@ -11,7 +11,7 @@ I am a first-year PhD candidate at HKUST NLP Group, advised by Professor Junxian
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present). Advisor: Professor Junxian He, HKUST NLP Group.
+- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present). Advisor: Professor Junxian He, who leads the HKUST NLP Group.
 - **B.Eng.**, Shanghai Jiao Tong University (2020–2024; graduated June 2024). Professor Junxian He previously advised me during undergraduate studies at SJTU.
 
 ## Research Experience
